@@ -1,4 +1,4 @@
-# u4-opus · m1
+# u4 · m1
 
 Rough snapshot. Mostly u3, copied into its own folder, plus the plan.
 

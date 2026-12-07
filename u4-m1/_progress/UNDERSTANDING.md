@@ -1,6 +1,6 @@
-# u4-opus: what I understand before building
+# u4: what I understand before building
 
-Written before the build, for Gill to read. u4-opus is a parallel version to compare against u3. It is not a replacement.
+Written before the build, for Gill to read. u4 is a parallel version to compare against u3. It is not a replacement.
 
 ## 1. Who Gill is as an artist
 
@@ -26,7 +26,7 @@ In practice: board cards get unequal sizes and offsets from a fixed pattern per 
 
 **The board level comes back.** The board level is what u3 skipped. In every chapter the order is: the sky, then the chapter's constellation (names turning into thumbnails where they sit), then the chapter's board, then a piece, then deeper. The breadcrumb names every level. There is one back button, and it goes up exactly one level. A tap on a chapter never jumps straight to a full-bleed piece.
 
-## 3. Each medium in u4-opus
+## 3. Each medium in u4
 
 I count levels from the sky. Sky = 0, the chapter's constellation = 1, the board = 2. The number in each heading is the deepest level.
 

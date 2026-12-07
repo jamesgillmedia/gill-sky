@@ -12,7 +12,7 @@ Featured order is One With the Devil, Weird Kid, Back to the Start, Backward Fal
 
 ## Sketch nav and motion
 
-The About calibre layer (stars gathering into the mark, and the 09_landscape thumbnail on desktop) is deferred to the Fable 3D pass, because that pass owns the sky depth and the stills that would have to move with it.
+The About calibre layer (stars gathering into the mark, and the 09_landscape thumbnail on desktop) is deferred to the 3D pass, because that pass owns the sky depth and the stills that would have to move with it.
 
 The player is a full-size state. A slim To Go bar sits under Film at full brightness. Tapping it grows the player from the touch point once the first still is in. A downward swipe shrinks it back into the bar, whichever point the film grew from. A featured card grows the next film from the card the same way. The entrance bokeh is capped. The mark steps up one level. The drawer is the separate control beside the mark. Esc on the sky leaves for the hub. A/B/C stays hidden unless `?dev=1`. Titles and Film chrome (Hire, role lines, the now-playing pill) use `#e8e4dc`. Reduce Motion keeps the same 1.2 s dissolve. Backward Fall carries the Leo Award for Best Student Production (2014, producer). Back to the Start stays `Co-director · Cinematographer · Producer`.
 
@@ -48,7 +48,7 @@ The sky bar mark is `#e8e4dc` with a dark shadow, so the cyan fringe is not part
 
 A pointer on the film player sheet does not also step the sky. The swipe that shrinks the player listens in the capture phase and stops there.
 
-## Fable 3D pass
+## 3D pass
 
 Red mode stays selectively true to colour. The environment and the menus go red on black. Photos, film frames, video, track artwork, and anything else that needs its real colour stay true. The incoming environment has to make that contrast fire, not wash it out.
 

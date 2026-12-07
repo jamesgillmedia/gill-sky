@@ -3,7 +3,7 @@
 Read this first if you are picking the work up in a fresh run.
 
 ## Rules for this folder
-- Work only in `u4-m3/` on branch `cursor/u4-opus-5d75`. Commit and push to that branch after every small step. **Never push to main, and never publish** until Gill says so.
+- Work only in `u4-m3/` on branch `the u4 working branch`. Commit and push to that branch after every small step. **Never push to main, and never publish** until Gill says so.
 - `RULEBOOK.md` (from `u4-spec.tgz`) overrides earlier steers. The far sky, top bar, camera, bloom, water, parallax, fly-through and minimap stay as in u3. Motion is the same with Reduce Motion on or off.
 - Hard rules from the brief still apply:
   - real media only, with no invented titles;

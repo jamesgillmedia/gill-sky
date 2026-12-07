@@ -1,4 +1,4 @@
-# u4-opus · m3
+# u4 · m3
 
 m3 starts from an exact copy of u3 and follows Gill's RULEBOOK. `CHECKLIST.md` lists every RULEBOOK line as pass or fail, with a screenshot for each.
 

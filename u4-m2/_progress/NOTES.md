@@ -1,4 +1,4 @@
-# u4-opus · m2 · the board level
+# u4 · m2 · the board level
 
 ## What changed since m1
 - **Every category has a board again.** The levels are now sky › category (constellation) › **board** › piece › deeper. Tapping and pinching both go one level deeper, and the back button goes up exactly one level.
