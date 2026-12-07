@@ -119,7 +119,7 @@ function logPair(tag, where, night, red, verdict) {
 
 async function gotoSky(page) {
   const t = Date.now();
-  await page.goto(BASE + 'fable-m4/?sky=1&theme=night&t=' + t + '#/', { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(BASE + 'm4-early/?sky=1&theme=night&t=' + t + '#/', { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForFunction(() => window.__u1 && __u1.ready && document.querySelector('#crumb .sig'), null, { timeout: 20000 });
   await sleep(400);
 }
@@ -337,7 +337,7 @@ async function runView(browser, vp) {
     await page.evaluate(() => { if (window.GJ_MARKMENU) GJ_MARKMENU.show(false); });
     await sleep(200);
 
-    await page.goto(BASE + 'fable-m4/?sky=1&t=' + Date.now() + '#film/one-with-the-devil', { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.goto(BASE + 'm4-early/?sky=1&t=' + Date.now() + '#film/one-with-the-devil', { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForFunction(() => document.querySelector('#layer .fp-frame img, #layer .heroframe img'), null, { timeout: 20000 });
     const still = await filmStillBox(page, vp);
     if (!still) ok(tag + ' film still found', false, 'no still');

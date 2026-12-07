@@ -17,7 +17,7 @@ import { loadGLB } from './glb.js';
 const D = window.OBJ_C, RINGS = D.rings, BOARD = D.board;
 const $ = id => document.getElementById(id);
 const M = p => 'media/' + p + '.webp', MT = p => 'media/' + p + '-480.webp';
-/* the m4 Objects board: '../#objects/board' when this folder sits at fable-m4/objects-3d/ (SHARED-NOTES wiring), else the local fable-m4 copy */
+/* the m4 Objects board: '../#objects/board' when this folder sits at m4-early/objects-3d/ (SHARED-NOTES wiring), else the local m4-early copy */
 const IN_SITE = /\/objects-3d\//.test(location.pathname);
 const M4 = IN_SITE ? '../#objects/board' : '../../#objects/board';
 const FROM = (location.search.match(/[?&]from=([\w-]+)/) || [])[1] || null, FROM_M4 = !!FROM;

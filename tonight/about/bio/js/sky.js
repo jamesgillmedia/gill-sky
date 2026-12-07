@@ -93,7 +93,7 @@ function boot(d){
   buildGlow();buildField();layout();
   fillPoem();dust();
   lands=landFrames();
-  if(window.GJ_OPEN)GJ_OPEN.mount(openCards()); /* fable-m4: Film cards board only */
+  if(window.GJ_OPEN)GJ_OPEN.mount(openCards()); /* m4-early: Film cards board only */
   bind();
   decide();
   ready=true;
@@ -614,7 +614,7 @@ function drawChapter(k,t,fa){
 }
 function isMid(){return cur.lv===1&&!onBoard()}
 
-/* fable-m4: the cards star (ported to the morning sky). Film only, never the home sky. Placed in screen space
+/* m4-early: the cards star (ported to the morning sky). Film only, never the home sky. Placed in screen space
  each frame in a free spot above, beside or below the Film strips; tap it (or pinch in on it) to open #film/cards. */
 function cardsBoardOn(){return !!(cur.cards||(window.GJ_OPEN&&GJ_OPEN.board))}
 function isCardsHit(x,y){
@@ -2397,7 +2397,7 @@ function hashOf(c){
   if(c.id&&byId[c.id])return '#'+byId[c.id].chapter+'/'+byId[c.id].slug;
   return '#/';
 }
-/* fable-m4: one door per chapter landing (lv1, not the board): Objects -> objects-3d/ (lit specimen viewer);
+/* m4-early: one door per chapter landing (lv1, not the board): Objects -> objects-3d/ (lit specimen viewer);
  Photo -> ../photo-lab/ (the Horizon room with the contact sheet, the lab root; no other lab rooms are linked). */
 function syncDoors(){
   var doors={objects:'gobj3d',photo:'gphoto'},k;
@@ -2561,7 +2561,7 @@ function dust(){
   for(var i=0;i<16;i++)h+='<i style="left:'+(rnd(i)*100).toFixed(1)+'%;top:'+(rnd(i+9)*100).toFixed(1)+'%;opacity:'+(0.2+rnd(i+3)*.6).toFixed(2)+'"></i>';
   d.innerHTML=h;
 }
-/* fable-m4: the Film cards board's cards (from 's openCards): Weird Kid first, then the preview-cards order.
+/* m4-early: the Film cards board's cards (from 's openCards): Weird Kid first, then the preview-cards order.
  To Go carries its muted preview clip and its song (play button only, never autoplayed). The old momo-480 loop tile is
  left out (only the momo2 v3 rising art is approved). Missing ids are skipped. */
 function openCards(){

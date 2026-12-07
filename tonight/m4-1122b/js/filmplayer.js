@@ -25,9 +25,9 @@ function stop(){halt();if(FP.root){var v=FP.root.querySelector('video.fp-loop');
    Reduce Motion does not freeze the loop. The board ladder in playback.js still prefers AV1. */
 function loopHtml(work){
   if(!work||work.id!=='film/weird-kid')return '';
-  return '<video class="fp-loop" muted playsinline webkit-playsinline loop preload="none" poster="../fable-m4/media/films/weird-kid/loop-poster.jpg" aria-label="Weird Kid">'+
-    '<source src="../fable-m4/media/films/weird-kid/loop-720.webm" type="video/webm">'+
-    '<source src="../fable-m4/media/films/weird-kid/loop-720.mp4" type="video/mp4">'+
+  return '<video class="fp-loop" muted playsinline webkit-playsinline loop preload="none" poster="../m4-early/media/films/weird-kid/loop-poster.jpg" aria-label="Weird Kid">'+
+    '<source src="../m4-early/media/films/weird-kid/loop-720.webm" type="video/webm">'+
+    '<source src="../m4-early/media/films/weird-kid/loop-720.mp4" type="video/mp4">'+
     '</video>';
 }
 function armLoop(root){

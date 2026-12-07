@@ -5,7 +5,7 @@
    Tap a piece to open it: a piece that leads into a ring goes through that ring, the others open their page.
    Scroll down for the rings and the board. Pinch in still goes through the first ring.
    Dev-only variants (../_tn/variants.js): A drift · B specimen case (one real photograph at a time in a lit case, the rest
-   further back in the dark, from fable-m4/versions/objects-b) · C slow orbit, the comparison sketch Gill asked for only.
+   further back in the dark, from m4-early/versions/objects-b) · C slow orbit, the comparison sketch Gill asked for only.
    Photographs are never graded or tinted. Nothing reads prefers-reduced-motion, so the output is the same with it on. */
 (function () {
   'use strict';
@@ -243,7 +243,7 @@
   addEventListener('resize', function () { layout(true) });
 
   /* ---------- the mark: one tap to this room's FAR (the front stage); tapped there, back to the star in the sky ---------- */
-  function toSky() { if (window.TN_HANDOFF) TN_HANDOFF.out(); if (history.length > 1) { history.back(); return } location.href = new URL('../fable-m4/', location.href).pathname + '#/' }
+  function toSky() { if (window.TN_HANDOFF) TN_HANDOFF.out(); if (history.length > 1) { history.back(); return } location.href = new URL('../m4-early/', location.href).pathname + '#/' }
   function atFront() { return document.body.classList.contains('at-board') && !document.body.classList.contains('at-detail') && boardEl.scrollTop < 40 }
   function toFront() { var o = window.__objc; if (document.body.classList.contains('at-detail')) { history.back(); return }
     if (o && o.S && o.S.lv !== 'board') { o.toBoard(); setTimeout(function () { boardEl.scrollTo({ top: 0 }) }, 700); return } boardEl.scrollTo({ top: 0, behavior: 'smooth' }) }

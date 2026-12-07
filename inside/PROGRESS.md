@@ -5,8 +5,8 @@ Read this first if you are picking the work up in a fresh run.
 Live: https://jamesgillmedia.github.io/gill-sky/inside/ (GitHub Pages from `main`, ~1-2 min after a push).
 
 ## Rules (from Gill, via the brief; RULEBOOK.md + DESIGN-SPEC.md win)
-- Work ONLY in `inside/`. Never edit `u4-opus-m4/` (another builder is in it), the repo root, `_sketch/`, `night-listening/` or any other folder.
-- m4 is read at runtime, read-only: `../u4-opus-m4/data.json`, `js/nov9.js`, `js/frames.js`, `js/reelshots.js`, `js/joio.js`, its media and fonts. Nothing is copied.
+- Work ONLY in `inside/`. Never edit `u4-m4/` (another builder is in it), the repo root, `_sketch/`, `night-listening/` or any other folder.
+- m4 is read at runtime, read-only: `../u4-m4/data.json`, `js/nov9.js`, `js/frames.js`, `js/reelshots.js`, `js/joio.js`, its media and fonts. Nothing is copied.
 - Commit + push to `main` after every small step; `git pull --rebase` first; never force-push. Update this file each step.
 - Same palette / type / top bar / star glow as m4. No `prefers-reduced-motion` branch anywhere (motion identical with Reduce Motion).
 - Never link to YouTube. Banned / held files are filtered in `js/data.js` (`BANNED`), plus vidA.mp4.

@@ -176,7 +176,7 @@ function abs(path){
 }
 function goRoom(name){
   if(window.__depth){__depth.goTo(name);return}
-  var dest={sky:'fable-m4/',film:'fable-m4/',sound:'fable-m4/'}[name];
+  var dest={sky:'m4-early/',film:'m4-early/',sound:'m4-early/'}[name];
   if(!dest)return;
   location.href=abs(dest)+(name==='sky'?'':'#'+name);
 }
@@ -190,7 +190,7 @@ function outside(e){return !e.target.closest('#markmenu,'+MARK+',#marktune,.mm-t
 function build(){
   menu=document.createElement('div');menu.id='markmenu';menu.hidden=true;menu.setAttribute('role','dialog');menu.setAttribute('aria-label','the mark menu');
   menu.className='dv-'+DV;
-  menu.innerHTML='<div class="mm-3d"><nav class="mm-top"><a data-href="fable-m4/list/" href="list/">list</a><a data-href="fable-m4/contact/" href="contact/">contact</a><a data-href="hub/" href="../hub/">hub</a><a data-href="tiled-moon/" href="../tiled-moon/">moon</a><button type="button" class="mm-tune" aria-expanded="false">tune</button></nav>'+
+  menu.innerHTML='<div class="mm-3d"><nav class="mm-top"><a data-href="m4-early/list/" href="list/">list</a><a data-href="m4-early/contact/" href="contact/">contact</a><a data-href="hub/" href="../hub/">hub</a><a data-href="tiled-moon/" href="../tiled-moon/">moon</a><button type="button" class="mm-tune" aria-expanded="false">tune</button></nav>'+
     '<nav class="mm-rooms" aria-label="rooms"><button type="button" data-go="sky">sky</button><button type="button" data-go="film">film</button><button type="button" data-go="sound">sound</button><a data-href="objects/" data-room="objects" href="../objects/">objects</a><a data-href="spaces/forest-garden/" data-room="spaces" href="../spaces/forest-garden/">spaces</a></nav>'+
     '<div class="mm-plate" hidden></div></div>';
   document.body.appendChild(menu);

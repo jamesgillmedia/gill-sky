@@ -1,7 +1,7 @@
 /* The only place that names photos, titles and captions. Everything here comes from the repo:
- - titles: u4-opus-m4/_sketch/objects/rings/MANIFEST.json (joio cup, ice cream scoop)
- - captions: that manifest's per-photo descriptions, u4-opus-m4/media/nov9/manifest.json ("reason" / "likely_object"),
- u4-opus-m4/data.json titles (hand-carved piece, carved spoon), and OBJECT-COVERAGE.md ( "close on the speckled wall")
+ - titles: u4-m4/_sketch/objects/rings/MANIFEST.json (joio cup, ice cream scoop)
+ - captions: that manifest's per-photo descriptions, u4-m4/media/nov9/manifest.json ("reason" / "likely_object"),
+ u4-m4/data.json titles (hand-carved piece, carved spoon), and OBJECT-COVERAGE.md ( "close on the speckled wall")
  - a frame with no repo caption shows only its file stem.
  Files live in media/ (built by tools/build_media.py and tools/cutout.py, EXIF/GPS stripped). Whole-piece frames are alpha cutouts (`cut`);
  sit:false means the piece floats (soft shadow below, not touching).
@@ -17,7 +17,7 @@ export const LAYERS = [
   { k: 'shop', name: 'shop' }
 ];
 
-const f = (img, stem, cap, extra) => Object.assign({ img: '../fable-m4/media/' + img + '.webp', stem, cap: cap || '' }, extra);
+const f = (img, stem, cap, extra) => Object.assign({ img: '../m4-early/media/' + img + '.webp', stem, cap: cap || '' }, extra);
 /* focus: where on the PREVIOUS stop's frame this one grows out of (0-1, 0-1). Used only for the sideways drift of the dolly. */
 
 export const SPECIMENS = [

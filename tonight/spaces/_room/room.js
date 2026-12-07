@@ -1,4 +1,4 @@
-/* Spaces · room chrome (spaces-1113), shared by spaces/forest-garden and fable-m4/versions/se-a.
+/* Spaces · room chrome (spaces-1113), shared by spaces/forest-garden and m4-early/versions/se-a.
  - The ᑕᐣᓯ mark + "spaces" crumb (top left). _tn/back.js wires the mark: at the room's top level it goes back to the star you
    came from in the sky; inside the gallery viewer it first closes the viewer. Esc and the browser's Back do the same.
  - The light-journey strip (light in · in · under · into the garden): the current stop is underlined; a tap glides there.

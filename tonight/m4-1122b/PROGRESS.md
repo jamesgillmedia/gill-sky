@@ -26,7 +26,7 @@ Plan drawings sit smaller on a `#04070b` mat with a soft vignette. The dev row `
 
 Gallery sheets and the drifting tiles fade in from `#04070b`. One hint line reads `the mark closes the sheet · next wraps to the start`, then leaves. The mark and crumb keep a `#04070b` text-shadow so the top bar stays readable over the garden.
 
-`tonight/fable-m4/versions/se-a/` carries the same sheet, caption, card, and fade. The live room is `tonight/spaces/forest-garden/`.
+`tonight/m4-early/versions/se-a/` carries the same sheet, caption, card, and fade. The live room is `tonight/spaces/forest-garden/`.
 
 The gallery Back control is inset past the mark. Back, Next, and the hint line sit above the To Go bar. The top scrim is darker in Red so the bar stays readable. Red lights the plan lines and the fibre tips; the fibre bodies keep their own colour. The lens glow is smaller along the shaft, and Red does not repaint the clear colour or the fog.
 

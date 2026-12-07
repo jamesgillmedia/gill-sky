@@ -1,4 +1,4 @@
-/* tonight/fable-m4 · the ghost arc (Gill's picked style).
+/* tonight/m4-early · the ghost arc (Gill's picked style).
    Drop-in replacement for js/ghostdial.js.
 
    A thin 110° arc (r 44) at a free screen edge, away from the thumb — the

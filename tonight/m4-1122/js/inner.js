@@ -3,7 +3,7 @@
  Further pinches only get closer. Pinch out is one step. */
 (function(){
 'use strict';
-var PRO2='', JOIOB='', NOV='../fable-m4/media/nov9/', ST='../fable-m4/media/studio/', DR='../fable-m4/media/drive/';
+var PRO2='', JOIOB='', NOV='../m4-early/media/nov9/', ST='../m4-early/media/studio/', DR='../m4-early/media/drive/';
 var S={step:0,scale:1,groups:[],gi:0,si:0,it:null,frags:[],t:0};
 var cache={};
 var subs=[];
@@ -281,7 +281,7 @@ function joioShots(){
   });
   return list;
 }
-/* fable-m4: Gill's 11 colourful/abstract Drive picks (box:drive-abstract picks.md, ranked; no titles exist, so none are
+/* m4-early: Gill's 11 colourful/abstract Drive picks (box:drive-abstract picks.md, ranked; no titles exist, so none are
  shown). Clips are silent and loop whole, like every clip on this base. Never 09-tour.MP4, screenshots or private files. */
 function driveShots(){
   return [
@@ -302,9 +302,9 @@ function cedarShots(){
   var list=[];
   ['carve','boards','materials','wire','spoon'].forEach(function(n){list.push(shot(PRO2+'img/objects/'+n+'-960.webp',{title:n}))});
   ['IMG_7571.webp','IMG_7443.webp'].forEach(function(n){list.push(shot(NOV+n,{title:'relief'}))});
-  list.push(shot(ST+'heat-480.webp',{clip:'../fable-m4/media/nov9/IMG_1202.mp4',title:'heat'}));
-  list.push(shot(ST+'unfired-480.webp',{clip:'../fable-m4/media/nov9/IMG_2787.mp4',title:'unfired cup'}));
-  list.push(shot(ST+'cup-hand-480.webp',{clip:'../fable-m4/media/nov9/IMG_2793.mp4',title:'cup'}));
+  list.push(shot(ST+'heat-480.webp',{clip:'../m4-early/media/nov9/IMG_1202.mp4',title:'heat'}));
+  list.push(shot(ST+'unfired-480.webp',{clip:'../m4-early/media/nov9/IMG_2787.mp4',title:'unfired cup'}));
+  list.push(shot(ST+'cup-hand-480.webp',{clip:'../m4-early/media/nov9/IMG_2793.mp4',title:'cup'}));
   return list;
 }
 function build(ctx){
@@ -321,10 +321,10 @@ function build(ctx){
       meta:"recognized with Best Public Art Concept and Council's Choice within the BIDC Public Art Intensive",
       body:"Spirit Eye of skwácháýs. A public art concept recognized with Best Public Art Concept and Council's Choice within the BIDC Public Art Intensive.",
       kind:'object',noPage:true,
-      media:{thumb:'../fable-m4/media/pro2/img/objects/spirit-eye.webp',big:'../fable-m4/media/pro2/img/objects/spirit-eye.webp'},
+      media:{thumb:'../m4-early/media/pro2/img/objects/spirit-eye.webp',big:'../m4-early/media/pro2/img/objects/spirit-eye.webp'},
       credits:["Best Public Art Concept","Council's Choice","BIDC Public Art Intensive"],
       shots:[
-        {title:'Spirit Eye of skwácháýs',src:'../fable-m4/media/pro2/img/objects/spirit-eye.webp'}
+        {title:'Spirit Eye of skwácháýs',src:'../m4-early/media/pro2/img/objects/spirit-eye.webp'}
       ],
       related:[],also:[],in_progress:false,isNew:false,ox:0,oy:0,sx:0,sy:0,gx:0,gy:0
     });

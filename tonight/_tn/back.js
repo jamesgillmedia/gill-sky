@@ -12,7 +12,7 @@
   function fromSky(){return history.length>1}
   function toSky(){
     if(history.length>1){history.back();return}
-    var u=new URL(root+'fable-m4/',location.href);
+    var u=new URL(root+'m4-early/',location.href);
     location.href=u.pathname+'#/'}
   function atTop(){var h=document.documentElement;return !h.classList.contains('deep')&&(!location.hash||location.hash==='#')&&!document.querySelector('[role=dialog]:not([hidden])')}
   function findMark(){

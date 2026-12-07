@@ -1,4 +1,4 @@
-/* u4-opus-m4/3d · first save: site-3d's sky (three.js r160, FogExp2, PerspectiveCamera, Points starfield, critically damped springs)
+/* u4-m4/3d · first save: site-3d's sky (three.js r160, FogExp2, PerspectiveCamera, Points starfield, critically damped springs)
  around the Spirit Eye anchor (js/spirit-eye.js, placeholder), with m4's six chapters as named star clusters orbiting it.
  Tap a cluster: fly to it; tap again (or its link): open its m4 2D page. Photo opens the reel (js/reel.js). */
 import * as SE from './spirit-eye.js';

@@ -1,4 +1,4 @@
-/* tonight/fable-m4 · the ghost dial (ported by hand from preview-proto-shell aced1af3): the default feedback for every slider while it is held (the tune menu, and any dial a module builds on the same rows).
+/* tonight/m4-early · the ghost dial (ported by hand from preview-proto-shell aced1af3): the default feedback for every slider while it is held (the tune menu, and any dial a module builds on the same rows).
    The menu steps aside and a thin partial arc (110 degrees) appears at the screen edge AWAY from the thumb: nearly transparent, a gold tick for the current value,
    faint end ticks, a default mark, the control's name in tiny type. It fades in within 150 ms and is gone about a second after release.
    It never sits over a photograph, a film, the waveform player or the calculator: it picks a free edge spot, or says "no safe place" (show() returns false) and the

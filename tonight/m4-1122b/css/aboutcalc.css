@@ -1,4 +1,4 @@
-/* tonight/fable-m4 · About · the bio calculator, 3D (js/aboutcalc.js). A = the m4 2D rules in sky.css, untouched.
+/* tonight/m4-early · About · the bio calculator, 3D (js/aboutcalc.js). A = the m4 2D rules in sky.css, untouched.
    B / C = one object of CSS-3D planes (preserve-3d), no library. Text is the warm white cap #e8e4dc. No reduced-motion branch. */
 #layers .ac3{display:none}
 #layers[data-v=B] #calcstage,#layers[data-v=B] #laytext,#layers[data-v=C] #calcstage,#layers[data-v=C] #laytext{display:none}

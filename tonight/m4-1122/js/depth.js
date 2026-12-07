@@ -139,7 +139,7 @@ function objectTiles(api){
   var subs=window.GJ_INNER&&GJ_INNER.groups?GJ_INNER.groups():[];
   return subs.map(function(it){
     var shots=it.shots||[],img='',i;
-    if(it.id==='objects/joio')img='../fable-m4/media/pro2/img/objects/cup-top-960.webp';
+    if(it.id==='objects/joio')img='../m4-early/media/pro2/img/objects/cup-top-960.webp';
     if(!img){
       for(i=0;i<shots.length;i++){
         if(/c\/00\.|wood-fired/i.test((shots[i].src||'')+' '+(shots[i].title||'')))continue;
@@ -382,7 +382,7 @@ function cupFirst(shots){
   return clips;
 }
 function spiritBeside(){
-  return '<div class="beside"><a href="#objects/spirit-eye" data-open="objects/spirit-eye"><img src="../fable-m4/media/pro2/img/objects/spirit-eye.webp" alt="">Spirit Eye</a></div>';
+  return '<div class="beside"><a href="#objects/spirit-eye" data-open="objects/spirit-eye"><img src="../m4-early/media/pro2/img/objects/spirit-eye.webp" alt="">Spirit Eye</a></div>';
 }
 function bindSpirit(root){
   var link=root&&root.querySelector&&root.querySelector('[data-open]');
@@ -680,7 +680,7 @@ function gallery(work){
   if(work&&work.id==='film/weird-kid'&&window.GJ_REEL){
     GJ_REEL.forEach(function(r){
       if(String(r.l)!=='22')return;
-      var src='../fable-m4/media/pro2/reel/'+r.f+'.webp';
+      var src='../m4-early/media/pro2/reel/'+r.f+'.webp';
       if(!seen[src]){seen[src]=1;all.push({src:src,t:0,clip:'',title:r.b||''})}
     });
   }
@@ -1042,7 +1042,7 @@ function setBleed(on){
 }
 function momentClip(src, work){
   var reel=src&&String(src).match(/\/reel\/(.+)\.webp$/);
-  if(reel)return '../fable-m4/media/pro2/reel/'+reel[1]+'.mp4';
+  if(reel)return '../m4-early/media/pro2/reel/'+reel[1]+'.mp4';
   var m=work&&work.media||{};
   if(work&&work.id==='film/weird-kid')return '';
   /* The Devil's one preview clip is not each still's own moment; fading into it swaps the picture and re-frames it. */
@@ -1137,7 +1137,7 @@ function paintFilm(el,work){
     return;
   }
   if(filmLv===1){
-    var hero=wk?'../fable-m4/media/pro2/frames/22/12.webp':work.id==='film/back-to-the-start'?'../fable-m4/media/pro2/frames/20/56.webp':heroOf(work,poster);
+    var hero=wk?'../m4-early/media/pro2/frames/22/12.webp':work.id==='film/back-to-the-start'?'../m4-early/media/pro2/frames/20/56.webp':heroOf(work,poster);
     if(!wk&&/\/sc\//.test(clip))clip='';
     /* Playback pack: the hero is the muted loop (720p for the two featured films).
        The full-length player file is not in this preview; this loop is the stand-in. */
@@ -1374,7 +1374,7 @@ function paintPiece(el){
   el.classList.add('on');
   if(piece.lv<=1){
     var face=work.media&&(work.media.big||work.media.thumb)||'';
-    if(work.id==='objects/joio')face='../fable-m4/media/pro2/img/objects/cup-top-960.webp';
+    if(work.id==='objects/joio')face='../m4-early/media/pro2/img/objects/cup-top-960.webp';
     if(!face){
       el.innerHTML='<div class="sheet full">'+titleHtml(piece.head||work)+'<div class="empty-slot">no picture of this piece</div></div>';
       return;
@@ -1405,7 +1405,7 @@ function paintPiece(el){
     if(shots[si].clip&&!/c\/00\.|wood-fired/i.test((shots[si].src||'')+' '+(shots[si].title||''))){moving=shots[si];break}
   }
   var stillFace='';
-  if(work.id==='objects/joio')stillFace='../fable-m4/media/pro2/img/objects/cup-top-960.webp';
+  if(work.id==='objects/joio')stillFace='../m4-early/media/pro2/img/objects/cup-top-960.webp';
   else if(work.media)stillFace=work.media.big||work.media.thumb||'';
   if(!stillFace){for(si=0;si<shots.length;si++)if(shots[si].src){stillFace=shots[si].src;break}}
   if(moving){

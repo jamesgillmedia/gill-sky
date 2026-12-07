@@ -1,4 +1,4 @@
-/* u4-opus-m4/3d-sky (the six chapters in a 3d sky). site-3d's sky (three.js r160 starfield shader, nebula glows, FogExp2)
+/* u4-m4/3d-sky (the six chapters in a 3d sky). site-3d's sky (three.js r160 starfield shader, nebula glows, FogExp2)
  with Option A's stability rules: still arrival, every chapter named, one gesture = one step, back + home + you-are-here.
  Film is layered: L1 r3 pyramid · L2 one film forward · L3 viewer · L4 its stills, one layer at a time.
  No service worker. No autoplay. Never links off-site to a video host. Data + media: ../data.json, ../media/. */

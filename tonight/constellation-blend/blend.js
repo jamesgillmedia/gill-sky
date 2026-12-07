@@ -1,6 +1,6 @@
 /* constellation · the home sky (magic baseline 1112, from the 4:45 piece-1 final).
-   Flat at rest: the m4 flat hub (ᑕᐣᓯ mark constellation from u4-opus-m4/_sketch/opener STROKES + the v3.2/v3.3 chapter
-   figures, SH in u4-opus-m4/js/sky.js). 3D only while you move: depth layers + drag/tilt parallax and a zoom that flies
+   Flat at rest: the m4 flat hub (ᑕᐣᓯ mark constellation from u4-m4/_sketch/opener STROKES + the v3.2/v3.3 chapter
+   figures, SH in u4-m4/js/sky.js). 3D only while you move: depth layers + drag/tilt parallax and a zoom that flies
    through near/far layers (feel of gilljames/sketch-3d), springing back to flat. Zoom is continuous (site-v3 / pro3-w5 /
    previews-board idea): every star is a work; it grows into its picture and more of its facts appear the closer you get.
    Motion never reads prefers-reduced-motion: it is the same with Reduce Motion on. Nothing auto-advances. */
@@ -346,8 +346,8 @@ addEventListener('resize',function(){resize();if(BOARD){BD.classList.toggle('sid
    Out, one level at a time: pinch-out, ‹ out, Esc, Back. Leaving a room brings you back to the star you entered from
    (the camera is saved when you go in). At the whole sky, one more step out is the opener's sky. Nothing moves on its
    own; there is no Reduce Motion branch, so the output is the same with it on. */
-var ROOMS={film:[['open ›','../fable-m4/#film']],photo:[['darkroom ›','../red-light/'],['photo lab ›','../photo-lab/']],objects:[['open ›','../objects/']],
-  spaces:[['spirit eye ›','../fable-m4/versions/se-a/'],['forest garden ›','../spaces/forest-garden/']],about:[['open ›','../fable-m4/#about/bio']],sound:[['open ›','../fable-m4/#sound']]};
+var ROOMS={film:[['open ›','../m4-early/#film']],photo:[['darkroom ›','../red-light/'],['photo lab ›','../photo-lab/']],objects:[['open ›','../objects/']],
+  spaces:[['spirit eye ›','../m4-early/versions/se-a/'],['forest garden ›','../spaces/forest-garden/']],about:[['open ›','../m4-early/#about/bio']],sound:[['open ›','../m4-early/#sound']]};
 var CHIP={k:null},CE=document.getElementById('chip');
 function chipOff(){if(!CHIP.k)return;CHIP.k=null;CE.classList.remove('on');CE.hidden=true}
 function chipOn(c,w,x,y){var rs=ROOMS[c.k];if(!rs)return;CHIP.k=c.k;CHIP.w=w||null;CHIP.x=x;CHIP.y=y;

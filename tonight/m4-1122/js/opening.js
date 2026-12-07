@@ -1,4 +1,4 @@
-/* fable-m4: on this base (morning ) the strip is used ONLY as the Film cards board (cards star inside Film,
+/* m4-early: on this base (morning ) the strip is used ONLY as the Film cards board (cards star inside Film,
  + no auto-swipe ). The morning opening is unchanged, so the strip is parked in the hidden #opb host and
  never shown on the way in. */
 /* The opening title card (approved by Gill via Eve, 9:44 AM Nov 11): when a visitor pinches in or waits on the opening,
@@ -87,7 +87,7 @@ function mount(list){
   track.appendChild(build(cards[0],0,'tail'));
   ctr=el('p','oc-k');root.appendChild(ctr);
   var d=el('div','oc-dots');for(var i=0;i<N;i++)d.appendChild(el('i'));root.appendChild(d);
-  host().appendChild(root); /* fable-m4: board-only, parked in the hidden host */
+  host().appendChild(root); /* m4-early: board-only, parked in the hidden host */
   root.addEventListener('pointerdown',down);
   addEventListener('pointermove',move,{passive:true});
   addEventListener('pointerup',up);addEventListener('pointercancel',up);
@@ -200,7 +200,7 @@ function host(){
 function park(){
   var land=document.getElementById('land'),h=document.getElementById('opb');
   if(h){h.classList.remove('on');h.setAttribute('aria-hidden','true')}
-  if(root&&root.parentNode!==h&&h)h.appendChild(root); /* fable-m4: stay in the hidden host, never over the morning opening */
+  if(root&&root.parentNode!==h&&h)h.appendChild(root); /* m4-early: stay in the hidden host, never over the morning opening */
   if(root)root.setAttribute('aria-label','title cards on the way into the sky');
 }
 function pick(){

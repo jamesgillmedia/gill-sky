@@ -2,9 +2,9 @@
    their own 'related making' group; the empty shop layer is hidden. Captions only from the repo; no file names shown.
    from gill-sky objects-3d-proto fe49cf3 objects-3d/js/data.js (the drab-fix version: whole pieces are alpha cutouts, cut:true; sit:false floats); media copied into r10/m4/objects-3d/media/. */
 /* The only place that names photos, titles and captions. Everything here comes from the repo:
-   - titles: u4-opus-m4/_sketch/objects/rings/MANIFEST.json (joio cup, ice cream scoop)
-   - captions: that manifest's per-photo descriptions, u4-opus-m4/media/nov9/manifest.json ("reason" / "likely_object"),
-     u4-opus-m4/data.json titles (hand-carved piece, carved spoon), and OBJECT-COVERAGE.md (e2aa7ba0 "close on the speckled wall")
+   - titles: u4-m4/_sketch/objects/rings/MANIFEST.json (joio cup, ice cream scoop)
+   - captions: that manifest's per-photo descriptions, u4-m4/media/nov9/manifest.json ("reason" / "likely_object"),
+     u4-m4/data.json titles (hand-carved piece, carved spoon), and OBJECT-COVERAGE.md (e2aa7ba0 "close on the speckled wall")
    - a frame with no repo caption shows only its file stem.
    Files live in media/ (built by tools/build_media.py, EXIF/GPS stripped).
    Order inside making/use: the camera's own file counter (IMG_xxxx) where there is one; files without a counter come after.

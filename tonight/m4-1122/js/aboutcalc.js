@@ -1,4 +1,4 @@
-/* tonight/fable-m4 · About · the bio calculator, three ways (about-1113; ported by hand from proto-shell modules/about-calc, variant B).
+/* tonight/m4-early · About · the bio calculator, three ways (about-1113; ported by hand from proto-shell modules/about-calc, variant B).
    A = the m4 2D calculator exactly as it is (glitch, seven layers, moon grid): this file stays out of its way.
    B = the same calculator as a crafted CSS-3D object: back, four sides (the photo's own edge pixels stretched across the depth, shaded
        by the light angle), a lit bevel, the face (the same m4 glitch pixels, via GJ_BIOCTL.core), a recessed display well where the photo's

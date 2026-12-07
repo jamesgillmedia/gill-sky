@@ -1,6 +1,6 @@
 const L=require('./lib');const {sleep,launch,DEVICES,Run,fs,path}=L;
 const which=process.argv[2]||'shell',outdir=process.argv[3]||'/tmp/qa/j/out',devs=(process.argv[4]||Object.keys(DEVICES).join(',')).split(',');
-const J=require('./'+which).journey,BASE=which==='shell'?(process.env.BASE||'http://127.0.0.1:8777/'):(process.env.BASE||'http://127.0.0.1:8980/fable-m4/');
+const J=require('./'+which).journey,BASE=which==='shell'?(process.env.BASE||'http://127.0.0.1:8777/'):(process.env.BASE||'http://127.0.0.1:8980/m4-early/');
 (async()=>{const b=await launch();const report={};
 for(const dev of devs){const rep={steps:[],gates:{}};report[dev]=rep;const runs={};
  for(const [theme,rm] of [['night','no-preference'],['red','no-preference'],['night','reduce']]){

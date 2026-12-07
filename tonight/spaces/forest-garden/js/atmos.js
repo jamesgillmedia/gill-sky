@@ -1,4 +1,4 @@
-/* Spaces · atmosphere + Red (spaces-1113). Shared by forest-garden and fable-m4/versions/se-a.
+/* Spaces · atmosphere + Red (spaces-1113). Shared by forest-garden and m4-early/versions/se-a.
  - Fog that drifts and light shafts that breathe through the fibre column (Sketch Artist's calibre target, Nov 12).
  - Red (Gill's pick): photographs and renders keep TRUE colour; the plan drawings and the fibre ends glow red; lines, light
    and structure map to the same red ink as the rest of the site (crimson-rose 255,68,87); black stays black.

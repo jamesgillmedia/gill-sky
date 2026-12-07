@@ -44,7 +44,7 @@ async def run(p, name, vp, mobile, rm, log):
     errs, bad = [], []
     pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
     pg.on('pageerror', lambda e: errs.append('pageerror: ' + str(e)))
-    pg.on('requestfailed', lambda r: bad.append('failed ' + r.url + ' ' + str(r.failure)) if 'inside/' in r.url or 'u4-opus-m4' in r.url else None)
+    pg.on('requestfailed', lambda r: bad.append('failed ' + r.url + ' ' + str(r.failure)) if 'inside/' in r.url or 'u4-m4' in r.url else None)
     pg.on('response', lambda r: bad.append(str(r.status) + ' ' + r.url) if r.status >= 400 else None)
     tag = f"{name}{'-rm' if rm else ''}"
     res = {'run': tag, 'steps': []}

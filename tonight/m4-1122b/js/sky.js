@@ -7,7 +7,7 @@
 'use strict';
 var Q = new URLSearchParams(location.search);
 var PROOF = true;
-var PRO2 = '../fable-m4/media/pro2/';
+var PRO2 = '../m4-early/media/pro2/';
 var REELB = PRO2 + 'reel/';
 var JOIOB = PRO2 + 'joio/';
 var ORDER = ['film','photo','objects','sound','about'];
@@ -105,7 +105,7 @@ function boot(d){
   buildGlow();buildField();layout();
   fillPoem();dust();
   lands=landFrames();
-  if(window.GJ_OPEN)GJ_OPEN.mount(openCards()); /* fable-m4: Film cards board only */
+  if(window.GJ_OPEN)GJ_OPEN.mount(openCards()); /* m4-early: Film cards board only */
   bind();
   decide();
   ready=true;
@@ -653,7 +653,7 @@ function drawChapter(k,t,fa){
 }
 function isMid(){return cur.lv===1&&!onBoard()}
 
-/* fable-m4: the cards star (ported to the morning sky). Film only, never the home sky. Placed in screen space
+/* m4-early: the cards star (ported to the morning sky). Film only, never the home sky. Placed in screen space
  each frame in a free spot above, beside or below the Film strips; tap it (or pinch in on it) to open #film/cards. */
 function cardsBoardOn(){return !!(cur.cards||(window.GJ_OPEN&&GJ_OPEN.board))}
 function isCardsHit(x,y){
@@ -2794,7 +2794,7 @@ function hashOf(c){
   if(c.id&&byId[c.id])return '#'+byId[c.id].chapter+'/'+byId[c.id].slug;
   return '#/';
 }
-/* fable-m4: one door per chapter landing (lv1, not the board): Objects -> objects-3d/ (lit specimen viewer);
+/* m4-early: one door per chapter landing (lv1, not the board): Objects -> objects-3d/ (lit specimen viewer);
  Photo -> ../photo-lab/ (the Horizon room with the contact sheet, the lab root; no other lab rooms are linked). */
 function syncDoors(){
   var doors={objects:'gobj3d',photo:'gphoto'},k;
@@ -2962,7 +2962,7 @@ function dust(){
   for(var i=0;i<16;i++)h+='<i style="left:'+(rnd(i)*100).toFixed(1)+'%;top:'+(rnd(i+9)*100).toFixed(1)+'%;opacity:'+(0.2+rnd(i+3)*.6).toFixed(2)+'"></i>';
   d.innerHTML=h;
 }
-/* fable-m4: the Film cards board's cards (from 's openCards): Weird Kid first, then the preview-cards order.
+/* m4-early: the Film cards board's cards (from 's openCards): Weird Kid first, then the preview-cards order.
  To Go carries its muted preview clip and its song (play button only, never autoplayed). The old momo-480 loop tile is
  left out (only the momo2 v3 rising art is approved). Missing ids are skipped. */
 function openCards(){
@@ -2970,9 +2970,9 @@ function openCards(){
   return ids.map(function(id){
     var it=byId[id];if(!it)return null;var m=it.media||{};
     var c={id:id,title:it.title,role:it.role||'',meta:it.meta||'',still:m.big||m.thumb||'',clip:m.pv||m.clip||'',kind:it.chapter==='sound'?'sound':it.chapter==='film'?'film':'object',portrait:m.h>m.w};
-    if(id==='film/weird-kid'){c.clip='../fable-m4/media/v3/media/pv/22-card.mp4';c.still='../fable-m4/media/v3/media/pv/22-card.webp'}
-    if(id==='film/repeat-feat-jessie-reyez'){c.clip='../fable-m4/media/v3/media/pv/16-card.mp4';c.still='../fable-m4/media/v3/media/pv/16-card.webp'}
-    if(id==='sound/to-go'){c.clip='../fable-m4/media/v3/media/pv/to-go.mp4';c.still='../fable-m4/media/v3/media/pv/to-go.webp';c.audio='../fable-m4/media/pro2/audio/to-go.mp3'}
+    if(id==='film/weird-kid'){c.clip='../m4-early/media/v3/media/pv/22-card.mp4';c.still='../m4-early/media/v3/media/pv/22-card.webp'}
+    if(id==='film/repeat-feat-jessie-reyez'){c.clip='../m4-early/media/v3/media/pv/16-card.mp4';c.still='../m4-early/media/v3/media/pv/16-card.webp'}
+    if(id==='sound/to-go'){c.clip='../m4-early/media/v3/media/pv/to-go.mp4';c.still='../m4-early/media/v3/media/pv/to-go.webp';c.audio='../m4-early/media/pro2/audio/to-go.mp3'}
     return c;
   }).filter(Boolean);
 }
@@ -3240,7 +3240,7 @@ function armToGo(){
     peaks.forEach(function(p,i){var px=16+i*30,h=Math.max(4,p*90);g2.beginPath();g2.arc(px,108-h,2.2,0,6.283);g2.fill();if(p>.45){g2.beginPath();g2.arc(px,108-h*.55,1.6,0,6.283);g2.fill()}});
     var b=document.createElement('b');b.textContent='To Go · Lost Coffee';
     var play=document.createElement('button');play.type='button';play.textContent='play';
-    var audio=document.createElement('audio');audio.preload='none';audio.src='../fable-m4/media/pro2/audio/to-go.mp3';
+    var audio=document.createElement('audio');audio.preload='none';audio.src='../m4-early/media/pro2/audio/to-go.mp3';
     play.addEventListener('click',function(ev){ev.stopPropagation();if(audio.paused){var p=audio.play();if(p&&p.catch)p.catch(function(){});play.textContent='pause'}else{audio.pause();play.textContent='play'}});
     sheet.appendChild(c);sheet.appendChild(b);sheet.appendChild(play);sheet.appendChild(audio);
     var sx=Math.max(0.08,72/Math.max(1,innerWidth)),sy=Math.max(0.06,28/Math.max(1,innerHeight));

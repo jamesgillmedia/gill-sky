@@ -134,7 +134,7 @@ async function togoOpacity(page, name) {
 
 async function sky(page, tag) {
   const t = Date.now();
-  await page.goto(BASE + 'fable-m4/?sky=1&t=' + t + '#/', { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(BASE + 'm4-early/?sky=1&t=' + t + '#/', { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForFunction(() => {
     const w = document.querySelector('#where');
     const sig = document.querySelector('#crumb .sig');
@@ -150,7 +150,7 @@ async function sky(page, tag) {
 
 async function about(page, tag) {
   const t = Date.now();
-  await page.goto(BASE + 'fable-m4/?sky=1&t=' + t + '#about', { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(BASE + 'm4-early/?sky=1&t=' + t + '#about', { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForFunction(() => {
     const w = document.querySelector('#where');
     return w && /about/i.test(w.textContent || '');
@@ -165,7 +165,7 @@ async function about(page, tag) {
 
 async function sound(page, tag) {
   const t = Date.now();
-  await page.goto(BASE + 'fable-m4/?sky=1&t=' + t + '#sound', { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(BASE + 'm4-early/?sky=1&t=' + t + '#sound', { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForFunction(() => {
     const w = document.querySelector('#where');
     return w && /sound/i.test(w.textContent || '');
@@ -179,7 +179,7 @@ async function sound(page, tag) {
     await expectWarm(page, tag + ' sound rail label', '#wrail li.here', 'color');
     await expectWarm(page, tag + ' sound rail dot', '#wrail li.here', 'backgroundColor', '::before');
   } else console.log('SKIP ' + tag + ' sound rail (not shown at this depth)');
-  await page.goto(BASE + 'fable-m4/player/?m4=1&t=' + t, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(BASE + 'm4-early/player/?m4=1&t=' + t, { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForFunction(() => document.querySelector('.hud .sig') && document.querySelector('#ttl'), null, { timeout: 15000 });
   await sleep(500);
   await expectWarm(page, tag + ' sound player mark', '.hud .sig', 'color');
@@ -191,7 +191,7 @@ async function sound(page, tag) {
 
 async function film(page, tag) {
   const t = Date.now();
-  await page.goto(BASE + 'fable-m4/?sky=1&t=' + t + '#film/board', { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(BASE + 'm4-early/?sky=1&t=' + t + '#film/board', { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForFunction(() => {
     const h = document.querySelector('#wrail li.here span');
     return h && /board/i.test(h.textContent || '');
@@ -199,7 +199,7 @@ async function film(page, tag) {
   await sleep(400);
   await expectWarm(page, tag + ' film board label', '#wrail li.here', 'color');
   await expectWarm(page, tag + ' film board dot', '#wrail li.here', 'backgroundColor', '::before');
-  await page.goto(BASE + 'fable-m4/?sky=1&t=' + t + '#film/one-with-the-devil', { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await page.goto(BASE + 'm4-early/?sky=1&t=' + t + '#film/one-with-the-devil', { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForFunction(() => {
     const h = document.querySelector('#wrail li.here span');
     return h && /devil/i.test(h.textContent || '');

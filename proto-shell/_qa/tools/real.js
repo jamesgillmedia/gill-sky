@@ -1,5 +1,5 @@
 const L=require('./lib');const {sleep,pinch,tap,lum}=L;
-const BASE=process.env.BASE||'http://127.0.0.1:8980/fable-m4/';
+const BASE=process.env.BASE||'http://127.0.0.1:8980/m4-early/';
 const cur=p=>p.evaluate(()=>__u1.cur);
 async function toSky(p,R){for(let i=0;i<14&&(await p.evaluate(()=>__u1.phase))!=='sky';i++){if(R.touch)await tap(R.cdp,R.d.viewport.width/2,R.d.viewport.height/2);else await p.mouse.click(R.d.viewport.width/2,R.d.viewport.height/2);await sleep(900)}await sleep(1500)}
 async function filmPt(p){return p.evaluate(()=>{const c=__u1.map.ch.find(x=>/film/i.test(x.k||x.n||x.t||''))||__u1.map.ch[0];return [c.x,c.y,JSON.stringify(c)]})}

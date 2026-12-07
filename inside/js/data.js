@@ -1,6 +1,6 @@
-/* Everything shown here comes from m4 (read-only): ../u4-opus-m4/data.json, js/nov9.js, js/frames.js, js/reelshots.js, js/joio.js.
+/* Everything shown here comes from m4 (read-only): ../u4-m4/data.json, js/nov9.js, js/frames.js, js/reelshots.js, js/joio.js.
    Constellation shapes, angles and the in-progress cluster are m4's (js/sky.js SH / ANG / ANGP / cluster). */
-export const M4 = '../u4-opus-m4/';
+export const M4 = '../u4-m4/';
 export const ORDER = ['film', 'photo', 'objects', 'sound', 'about'];
 const ANG = {about: -90, photo: -18, objects: 54, sound: 126, film: 198};
 const ANGP = {about: -90, photo: -36, objects: 36, sound: 144, film: 216};
